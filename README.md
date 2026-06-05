@@ -14,4 +14,4 @@ Este projeto foi criado para aprender o fluxo de contribuição com Pull Request
 
 ## Contribuindo
 
-Sinta-se à vontade para abrir issues e pull requets com sugestões.
+Sinta-se à vontade para abrir issues e pull requests com sugestões.
